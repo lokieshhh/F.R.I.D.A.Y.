@@ -1,0 +1,12 @@
+requests>=2.32.0
+faster-whisper>=1.1.0
+sounddevice>=0.5.0
+numpy>=1.26.0
+psutil>=6.0.0
+winotify>=1.1.0
+pycaw>=20240210
+comtypes>=1.4.0
+pystray>=0.19.5
+pillow>=10.0.0
+edge-tts>=7.0.0
+kokoro-onnx>=0.4.7

@@ -1,0 +1,15 @@
+{
+  "model": "small.en",
+  "available_models": ["tiny.en", "base.en", "small", "small.en", "medium", "large-v3-turbo"],
+  "wake_model": "tiny.en",
+  "language": "en",
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads": 6,
+  "vad_filter": true,
+  "vad_min_silence_ms": 350,
+  "vad_speech_pad_ms": 150,
+  "fuzzy_cutoff": 0.82,
+  "prefer_builtin_mic": true,
+  "barge_in_enabled": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "friday-electron-popup",
+  "version": "1.0.0",
+  "description": "Transparent Three.js neural-brain desktop popup for FRIDAY over localhost WebSocket",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test:ws": "node test_ws.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "engine": "edge-tts",
+  "speed": 1.07,
+  "volume": 0.9,
+  "edge_voice": "en-GB-SoniaNeural",
+  "edge_alternatives": [
+    "en-GB-LibbyNeural",
+    "en-GB-MaisieNeural",
+    "en-IE-EmilyNeural"
+  ],
+  "kokoro_voice": "bf_emma",
+  "kokoro_alternatives": [
+    "bf_isabella",
+    "bf_lily"
+  ],
+  "kokoro_model_path": "models/kokoro-v1.0.onnx",
+  "kokoro_voices_path": "models/voices-v1.0.bin",
+  "fallback_to_kokoro": true,
+  "sapi_fallback": true,
+  "websocket_enabled": true
+}

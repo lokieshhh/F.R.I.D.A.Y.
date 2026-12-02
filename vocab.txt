@@ -1,0 +1,29 @@
+# Custom vocabulary passed to faster-whisper as initial_prompt + hotwords.
+# One word or short phrase per line (lines starting with # are ignored). Changes auto-reload.
+FRIDAY
+Lokesh
+YouTube
+Brave browser
+Valorant
+VLC Media Player
+Spotify
+Google Chrome
+Notepad
+VS Code
+PowerShell
+RTX 5060
+Ryzen 9
+Ollama
+Whisper
+Kokoro
+SoniaNeural
+Electronics Engineering
+STM32
+UART
+PCB
+higher
+lower
+pause
+play
+unmute
+clipboard

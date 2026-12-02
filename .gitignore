@@ -1,0 +1,24 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node / Electron dependencies
+node_modules/
+electron-popup/node_modules/
+
+# Large downloaded model binaries (>100 MB; see TTS_README.md)
+models/
+
+# Personal SQLite memory DB & runtime logs
+assistant.db
+assistant.db-wal
+assistant.db-shm
+friday.log
+stt_debug.log
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
